@@ -1,0 +1,230 @@
+/* =========================
+   RESET BÁSICO
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0a001a, #1a0033, #000);
+    color: #ffffff;
+    width: 80%; 
+    margin: 0 auto; 
+    padding: 2% 0;
+}
+
+
+/* =========================
+   TOPO
+========================= */
+.foto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+}
+
+
+/* =========================
+   IMAGEM
+========================= */
+.div_imagem {
+    background: black;
+    padding: 10px;
+    border-radius: 50%;
+    box-shadow: 0 0 25px rgba(140, 0, 255, 0.6);
+}
+
+.imagem {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #8b5cf6;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.imagem:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px #8b5cf6;
+}
+
+
+/* =========================
+   NOME
+========================= */
+.nome {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px 40px;
+    border-radius: 20px;
+    border: 1px solid #8b5cf6;
+}
+
+.nome h1 {
+    color: #c084fc;
+    font-size: 2rem;
+}
+
+
+/* =========================
+   LINHAS
+========================= */
+hr {
+    border: none;
+    height: 4px;
+    background: linear-gradient(to right, transparent, #8b5cf6, transparent);
+    margin: 20px 0;
+}
+
+
+/* =========================
+   PERFIL
+========================= */
+.Perfil {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.locomoveperfil {
+    display: inline-block;
+    padding: 10px 30px;
+    border-radius: 20px;
+    background: #8b5cf6;
+    color: black;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   COMPETÊNCIAS
+========================= */
+.principaiscompetencia {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+li {
+    margin: 10px 0;
+}
+
+
+/* =========================
+   LINKS
+========================= */
+a {
+    text-decoration: none;
+    color: #eaeaea;
+    background: rgba(139, 92, 246, 0.2);
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+a:hover {
+    background: #8b5cf6;
+    color: rgb(255, 0, 0);
+    box-shadow: 0 0 15px #8b5cf6;
+}
+
+/* =========================
+   EXPERIÊNCIA PROFISSIONAL (CORRIGIDO)
+========================= */
+
+.experienciaprofissional {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* cada cargo principal */
+.experienciaprofissional > ol > li {
+    margin: 15px 0;
+    font-weight: bold;
+    color: #c084fc;
+    text-align: left; /* melhora leitura */
+    margin-top: 20px;
+}
+
+/* lista interna (UL) */
+.ul1 {
+    list-style: disc;
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+/* itens da lista interna */
+.experienciaprofissional ul li {
+    font-weight: normal;
+    color: #eaeaea;
+}
+
+/* =========================
+   FORMAÇÃO ACADÊMICA
+========================= */
+.formacaoacademica {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+.telefone::before {
+    content: "📞 ";
+    margin: 10px 0;
+    font-size: 30px;
+}
+
+.email::before {
+    content: "📧 ";
+    margin: 10px 0;
+    font-size: 30px;
+}
+
+.endereco::before {
+    content: "📍 ";
+    margin: 10px 0;
+    font-size: 30px;
+}
+.nome1 {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px 40px;
+    border-radius: 20px;
+    border: 1px solid #8b5cf6;
+}
+.nome1 h1 {
+    color: #c084fc;
+    font-size: 1rem;
+}
+.tabela{
+    border: solid 3px #8b5cf6;
+}
+.div_imagem1 {
+    background: black;
+    padding: 10px;
+    border-radius: 10%;
+    box-shadow: 0 0 25px rgba(140, 0, 255, 0.6);
+}
+.video{
+    padding: 10px;
+}
+.v1{
+    padding: 20px 0px;
+}
